@@ -1,0 +1,128 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    background:#111;
+    padding:20px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    box-shadow:0 0 10px #00ffcc;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+.hero{
+    text-align:center;
+    padding:150px 20px;
+    background-image:url("../images/game.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+h1{
+    color:#00ffcc;
+}
+
+h2{
+    color:#00ffcc;
+}
+
+h1, h2{
+    animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.games{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+.game-card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    margin:20px;
+    width:300px;
+    transition:0.4s;
+    box-shadow:0 0 10px rgba(0,255,204,0.2);
+    text-align:center;
+}
+
+.game-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00ffcc;
+}
+
+img{
+    width:100%;
+    border-radius:12px;
+}
+
+video{
+    width:100%;
+    border-radius:12px;
+    margin-top:10px;
+}
+
+form input,
+form textarea{
+    width:90%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    background:#00ffcc;
+    color:black;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+}
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    color:#00ffcc;
+}
